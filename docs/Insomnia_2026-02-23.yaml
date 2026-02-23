@@ -1,0 +1,338 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: S1_R1 - AT1_PBE 1
+meta:
+  id: wrk_29251c00fafc46148daa4f123a380d7e
+  created: 1771860400368
+  modified: 1771860400368
+  description: ""
+collection:
+  - name: Produtos
+    meta:
+      id: fld_dab07389a3774435a560806ad8528a16
+      created: 1771860411318
+      modified: 1771865158105
+      sortKey: -1771860411318
+      description: ""
+    children:
+      - url: " http://localhost:8081/produto"
+        name: Criar
+        meta:
+          id: req_384a9bbd3e1542e7a5a2206f44322753
+          created: 1771860414941
+          modified: 1771865393517
+          isPrivate: false
+          description: ""
+          sortKey: -1771860414941
+        method: POST
+        body:
+          mimeType: multipart/form-data
+          params:
+            - name: vinculoImagem
+              value: ""
+              description: ""
+              disabled: false
+              fileName: C:\Users\45567392842\Downloads\download (2).jpg
+              type: file
+            - name: nomeProduto
+              value: Anel de ouro
+              description: ""
+              disabled: false
+            - name: valorProduto
+              value: "500.00"
+              description: ""
+              disabled: false
+            - name: dataCad
+              value: 2025-05-09 13:00:00
+              description: ""
+              disabled: false
+            - name: idCategoria
+              value: "2"
+              description: ""
+              disabled: false
+        headers:
+          - name: Content-Type
+            value: multipart/form-data
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: " http://localhost:8081/produto"
+        name: Listar
+        meta:
+          id: req_dc54eee489804fcd9dc682188d4d98cb
+          created: 1771863415659
+          modified: 1771865080803
+          isPrivate: false
+          description: ""
+          sortKey: -1771863415659
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: " http://localhost:8081/produto/1"
+        name: Buscar por ID
+        meta:
+          id: req_35a9849092e0454f9e75460e9875139b
+          created: 1771865160492
+          modified: 1771865185370
+          isPrivate: false
+          description: ""
+          sortKey: -1771865160492
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: " http://localhost:8081/produto/2"
+        name: Atualizar
+        meta:
+          id: req_dab56c05ae7b4024b402df0ba3e52742
+          created: 1771865204140
+          modified: 1771865399375
+          isPrivate: false
+          description: ""
+          sortKey: -1771865204140
+        method: PUT
+        body:
+          mimeType: multipart/form-data
+          params:
+            - name: vinculoImagem
+              value: ""
+              description: ""
+              disabled: false
+              fileName: C:\Users\45567392842\Downloads\download (3).jpg
+              type: file
+            - name: nomeProduto
+              value: Pulseira
+              description: ""
+              disabled: false
+            - name: valorProduto
+              value: "500.00"
+              description: ""
+              disabled: false
+            - name: dataCad
+              value: 2025-05-09 13:00:00
+              description: ""
+              disabled: false
+            - name: idCategoria
+              value: "2"
+              description: ""
+              disabled: false
+        headers:
+          - name: Content-Type
+            value: multipart/form-data
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: " http://localhost:8081/produto/2"
+        name: Deletar
+        meta:
+          id: req_d89e49719760495591c000a0826c9de5
+          created: 1771865442579
+          modified: 1771865471862
+          isPrivate: false
+          description: ""
+          sortKey: -1771865442579
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: categoria
+    meta:
+      id: fld_06df2dfaa99941aa8d5587c12174eb58
+      created: 1771860522041
+      modified: 1771860522041
+      sortKey: -1771860522041
+      description: ""
+    children:
+      - url: http://localhost:8081/categoria
+        name: Criar
+        meta:
+          id: req_c49d8af22a914e559a49b58dc819ef39
+          created: 1771860555583
+          modified: 1771862473600
+          isPrivate: false
+          description: ""
+          sortKey: -1771860555583
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"descricaoCategoria": "Joias"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/categoria
+        name: listar
+        meta:
+          id: req_c5b6f54541254ab98e57026a2a5b434f
+          created: 1771862291438
+          modified: 1771862305575
+          isPrivate: false
+          description: ""
+          sortKey: -1771862291438
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/categoria/2
+        name: Buscar por ID
+        meta:
+          id: req_a81e79c9a5484a5390ea78997b10aff1
+          created: 1771862323361
+          modified: 1771862479912
+          isPrivate: false
+          description: ""
+          sortKey: -1771862323361
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/categoria/1
+        name: atualizar
+        meta:
+          id: req_b61a03931b4e4bf398ed3dba57264620
+          created: 1771862388586
+          modified: 1771862422956
+          isPrivate: false
+          description: ""
+          sortKey: -1771862388586
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"descricaoCategoria": "Calças"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/categoria/1
+        name: excluir
+        meta:
+          id: req_f1667ea110b646dbaf5ce4a52b8f43b5
+          created: 1771862442798
+          modified: 1771862461656
+          isPrivate: false
+          description: ""
+          sortKey: -1771862442798
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_cff6d5468456913d23b16c799c0d4b9956951fea
+    created: 1771860400387
+    modified: 1771860400387
+environments:
+  name: Base Environment
+  meta:
+    id: env_cff6d5468456913d23b16c799c0d4b9956951fea
+    created: 1771860400378
+    modified: 1771860400378
+    isPrivate: false
